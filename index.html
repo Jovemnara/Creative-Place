@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Creative Place — Conectando Talentos e Oportunidades</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Creative Place conecta talentos e oportunidades. Cadastre serviços, encontre freelancers e vagas criativas em um só lugar.">
+  <meta name="keywords" content="freelancer, vagas, serviços criativos, design, som, arte, tecnologia, trabalho remoto, contratar, divulgar, talentos, oportunidades">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    :root {
+      --accent: #6c63ff;
+      --muted: #6b7280;
+      --gradient: linear-gradient(120deg, #6c63ff, #9b5de5, #f15bb5, #00bbf9, #00f5d4);
+    }
+    body {
+      background: #f9fafb;
+      color: #111827;
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
+    }
+    header {
+      background: white;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .card {
+      background: white;
+      border-radius: 1rem;
+      padding: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,.05);
+      transition: .2s;
+    }
+    .card:hover { box-shadow: 0 4px 10px rgba(0,0,0,.08); }
+    .banner {
+      background: var(--gradient);
+      background-size: 400% 400%;
+      animation: gradientShift 10s ease infinite;
+      color: white;
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="px-6 py-4 flex justify-between items-center">
+    <h1 class="font-bold text-xl text-[var(--accent)]">Creative Place</h1>
+    <nav class="space-x-4">
+      <a href="#cadastro" class="text-[var(--accent)] font-medium hover:underline">Cadastrar</a>
+      <a href="#diretorio" class="text-[var(--accent)] font-medium hover:underline">Diretório</a>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner relative h-[300px] flex items-center justify-center text-center">
+    <div class="relative z-10 px-6">
+      <h2 class="text-3xl md:text-4xl font-bold mb-3 text-white drop-shadow-lg">Creative Place</h2>
+      <p class="text-white/80 text-lg mb-5">Conectando talentos e oportunidades em um só lugar.</p>
+      <a href="#cadastro" class="px-6 py-3 bg-white text-[var(--accent)] font-semibold rounded-full shadow hover:bg-gray-100 transition">Começar Agora</a>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <main class="flex-1 px-6 py-8 max-w-5xl mx-auto">
+
+    <!-- Aviso -->
+    <section class="bg-yellow-50 border border-yellow-300 text-yellow-800 px-5 py-4 rounded-xl mb-6">
+      ⚠️ <strong>Aviso:</strong> O contato entre usuários é de total responsabilidade das partes envolvidas. Antes de contratar ou se candidatar, verifique informações, portfólios e perfis profissionais.
+    </section>
+
+    <!-- CADASTRO -->
+    <section id="cadastro" class="mb-12">
+      <h2 class="text-2xl font-semibold mb-4 text-[var(--accent)]">Cadastre um Serviço ou Vaga Freelancer</h2>
+      <p class="text-[var(--muted)] mb-6 leading-relaxed">
+        A <strong>Creative Place</strong> é um espaço colaborativo onde freelancers e empresas podem se conectar. Este formulário é apenas ilustrativo nesta versão estática.
+      </p>
+
+      <form class="bg-white rounded-xl shadow-lg border p-6 grid gap-4 max-w-2xl mx-auto">
+        <input placeholder="Seu nome completo" class="border p-3 rounded-lg focus:ring-2 focus:ring-[var(--accent)] outline-none" />
+        <input placeholder="Serviço ou vaga oferecida" class="border p-3 rounded-lg focus:ring-2 focus:ring-[var(--accent)] outline-none" />
+        <textarea placeholder="Descrição do serviço ou vaga" rows="4" class="border p-3 rounded-lg focus:ring-2 focus:ring-[var(--accent)] outline-none"></textarea>
+        <input placeholder="Cidade ou local" class="border p-3 rounded-lg focus:ring-2 focus:ring-[var(--accent)] outline-none" />
+        <input placeholder="WhatsApp, e-mail ou outro meio de contato" class="border p-3 rounded-lg focus:ring-2 focus:ring-[var(--accent)] outline-none" />
+        <button type="button" class="bg-[var(--accent)] text-white py-3 rounded-lg font-semibold hover:brightness-110 transition">🚀 Enviar (Desativado)</button>
+      </form>
+      <p class="text-center mt-4 text-[var(--accent)] font-medium">Esta é uma versão de demonstração do site.</p>
+    </section>
+
+    <!-- DIRETÓRIO -->
+    <section id="diretorio">
+      <h2 class="text-2xl font-semibold mb-4 text-[var(--accent)]">Diretório de Serviços e Vagas</h2>
+      <input type="text" placeholder="🔍 Buscar..." class="w-full border rounded-lg px-4 py-2 mb-6 focus:ring-2 focus:ring-[var(--accent)] outline-none">
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="card">
+          <h3 class="text-lg font-semibold mb-1">Maria Silva</h3>
+          <p class="text-[var(--accent)] font-medium">Designer Gráfica</p>
+          <p class="text-gray-700 my-2 text-sm">Crio identidades visuais criativas e modernas. Atendo projetos para marcas sustentáveis e culturais.</p>
+          <p class="text-sm text-gray-500">📍 São Paulo - SP</p>
+          <p class="text-sm text-gray-600">📞 contato@mariasilva.com</p>
+        </div>
+
+        <div class="card">
+          <h3 class="text-lg font-semibold mb-1">Lucas Pereira</h3>
+          <p class="text-[var(--accent)] font-medium">Produtor Musical</p>
+          <p class="text-gray-700 my-2 text-sm">Especialista em design sonoro e mixagem de áudio. Produzo trilhas e jingles personalizados.</p>
+          <p class="text-sm text-gray-500">📍 Rio de Janeiro - RJ</p>
+          <p class="text-sm text-gray-600">📞 lucas.som@example.com</p>
+        </div>
+
+        <div class="card">
+          <h3 class="text-lg font-semibold mb-1">Ana Souza</h3>
+          <p class="text-[var(--accent)] font-medium">Social Media</p>
+          <p class="text-gray-700 my-2 text-sm">Ajudo marcas a crescer com estratégias criativas e conteúdo visual autêntico.</p>
+          <p class="text-sm text-gray-500">📍 Salvador - BA</p>
+          <p class="text-sm text-gray-600">📞 @ana.smm</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BOTÃO FLUTUANTE -->
+  <button class="fixed bottom-6 right-6 bg-[var(--accent)] text-white px-5 py-3 rounded-full shadow-lg font-semibold hover:scale-105 transition"
+    onclick="document.querySelector('#cadastro').scrollIntoView({behavior:'smooth'})">
+    + Novo Cadastro
+  </button>
+</body>
+</html>
